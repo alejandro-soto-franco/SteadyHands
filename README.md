@@ -1,3 +1,7 @@
+> `Fork` `Signal processing` · [gyandevj/SteadyHands#7](https://github.com/gyandevj/SteadyHands/pull/7)
+>
+> My change limits the spectral peak concentration calculation to the tremor band.
+
 # SteadyHand
 
 > **Assistive Web Interaction with Real-Time Tremor Stabilization & Hardware Motion Sensing**
